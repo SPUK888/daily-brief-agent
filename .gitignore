@@ -1,0 +1,7 @@
+.env
+*.db
+*.log
+*.mp3
+last_brief.txt
+__pycache__/
+*.pyc
